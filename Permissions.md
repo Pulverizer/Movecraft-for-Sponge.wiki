@@ -11,8 +11,7 @@ eg. `movecraft.crew.command`
   * bypasslock  
   * createsign  
     * commander
-    * crew
-    * [craftType]  
+    * crew  
     * subcraftrotate  
     * contacts  
     * status  
@@ -29,6 +28,7 @@ eg. `movecraft.crew.command`
       * aa  
       * cannons
   * [craftType]
+    * create  
     * crew  
       * command  
       * pilot  

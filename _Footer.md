@@ -1,1 +1,1 @@
-<pre><h2><a href="https://ore.spongepowered.org/BernardisGood/Movecraft-for-Sponge">Releases</a>   -   <a href="https://discord.gg/5Wj8yxy">Discord</a>   -   <a href="https://github.com/Pulverizer/Movecraft-for-Sponge/issues">Issue Tracker</a></h2></pre>
+<h2><a href="https://ore.spongepowered.org/BernardisGood/Movecraft-for-Sponge">Releases</a>&emsp;-&emsp;<a href="https://discord.gg/5Wj8yxy">Discord</a>&emsp;-&emsp;<a href="https://github.com/Pulverizer/Movecraft-for-Sponge/issues">Issue Tracker</a></h2>

@@ -24,9 +24,6 @@ eg. `movecraft.crew.command`
     * cruise  
     * ascend  
     * descend  
-    * director  
-      * aa  
-      * cannons
   * [craftType]
     * create  
     * crew  

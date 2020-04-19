@@ -10,57 +10,57 @@ canCruise | false | Yes
 rotateAtMidpoint | false | Yes
 maxHeightLimit | 255 | Yes
 maxHeightAboveGround | -1 (Disabled) | Yes
-collisionExplosion | 0 | ?
-detectionMultiplier | 0 | ?
-underwaterDetectionMultiplier | detectionMultiplier | ?
+collisionExplosion | 0 | Supposedly
+detectionMultiplier | 0 | Supposedly
+underwaterDetectionMultiplier | detectionMultiplier | Supposedly
 speed | | Yes
 cruiseSkipBlocks | 0 | Yes
 vertCruiseSkipBlocks | cruiseSkipBlocks | Yes
 cruiseSpeed | speed | Yes
-dynamicLagSpeedFactor | 0 | ?
+dynamicLagSpeedFactor | 0 | No
 fuelBurnRate | 0 | Yes
 sinkPercent | 0 | Yes
 overallSinkPercent | 0 | Yes
-tryNudge | false | ?
+tryNudge | false | No
 canStaticMove | false | Yes
 maxStaticMove | 10000 | Yes
 moveblocks | | Yes
 flyblocks | | Yes
 requiresSpecificPerms | true | Yes
-furnaceBlocks | Furnace | ?
-fuelItems | Coal/Charcoal (8), Coal Block (72) | ?
-requireWaterContact | false | ?
-canTeleport | false | Yes
+furnaceBlocks | Furnace | Yes
+fuelItems | Coal/Charcoal (8), Coal Block (72) | Yes
+requireWaterContact | false | Supposedly
+canTeleport | false | Supposedly
 cruiseOnPilot | false | Yes
 cruiseOnPilotVertMove | 0 | Yes
 allowVerticalMovement | true | Yes
 allowHorizontalMovement | true | Yes
-allowRemoteSign | true | ?
-allowCannonDirectorSign | true | ?
-allowAADirectorSign | true | ?
-halfSpeedUnderwater | false | ?
-focusedExplosion | false | ?
-mustBeSubcraft | false | ?
-staticWaterLevel | 0 | ?
-sinkTickRate | 0 | ?
+allowRemoteSign | true | Supposedly
+allowCannonDirectorSign | true | Supposedly
+allowAADirectorSign | true | Supposedly
+halfSpeedUnderwater | false | Yes
+focusedExplosion | false | Yes
+mustBeSubcraft | false | Supposedly
+staticWaterLevel | 0 | No
+sinkTickRate | 0 | Yes
 keepMovingOnSink | false | Yes
-smokeOnSink | 0 | ?
-explodeOnCrash | 0 | ?
+smokeOnSink | 0 | No
+explodeOnCrash | 0 | Yes
 minHeightLimit | 0 | Yes
-canDirectControl | true | ?
-canHover | false | ?
-canHoverOverWater | true | ?
+canDirectControl | true | Supposedly
+canHover | false | No
+canHoverOverWater | true | No
 moveEntities | true | Yes
 onlyMovePlayers | true | Yes
 useGravity | false | No
-hoverLimit | 0 | ?
+hoverLimit | 0 | No
 harvestBlocks | | No
 harvesterBladeBlocks | | No
-passthroughBlocks | | ?
+passthroughBlocks | | Supposedly
 allowVerticalTakeoffAndLanding | true | Yes
-dynamicFlyBlockSpeedFactor | 0 | ?
-dynamicFlyBlock | | ?
-chestPenalty | 0 | ?
+dynamicFlyBlockSpeedFactor | 0 | No
+dynamicFlyBlock | | No
+chestPenalty | 0 | No
 
 <br/><br/>
 ## Example Config:

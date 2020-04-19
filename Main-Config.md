@@ -16,8 +16,8 @@ SetHomeToCrewSign | true | No
 RequireCreatePerm | false | Yes
 TNTContactExplosives | true | ?
 FadeWrecksAfter | 0 | ?
-DisableShadowBlocks | [] | No
-DurabilityOverride | [] | No
+DisableShadowBlocks | | No
+DurabilityOverride | | No
 SinkOnCrewDeath | true | ?
 ReleaseOnCrewDeath | true | ?
 
